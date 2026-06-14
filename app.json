@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Egg Rush",
+    "slug": "egg-rush",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#0F0B1E"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.eggrush.app"
+    },
+    "android": {
+      "package": "com.eggrush.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0F0B1E"
+      }
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
